@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Valentine ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin:0;
+  font-family: Arial, sans-serif;
+  height:100vh;
+  overflow:hidden;
+  color:white;
+}
+
+/* Screens */
+.screen {
+  position:absolute;
+  inset:0;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  transition:0.7s;
+}
+.hidden { display:none; }
+
+/* Front page */
+#front {
+  background: linear-gradient(#3a005f, black);
+}
+#front img {
+  width:80%;
+  max-width:300px;
+  border-radius:20px;
+  border:4px solid white;
+}
+button {
+  margin-top:25px;
+  padding:15px 40px;
+  font-size:22px;
+  border:none;
+  border-radius:40px;
+  background:#ff2f7d;
+  color:white;
+}
+
+/* Message page */
+#message {
+  background:
+    linear-gradient(rgba(0,0,0,.65), rgba(0,0,0,.65)),
+    url("him.jpg");
+  background-size:cover;
+  background-position:center;
+  text-align:center;
+  padding:20px;
+}
+.box {
+  background:rgba(0,0,0,.7);
+  padding:20px;
+  border-radius:20px;
+}
+#final {
+  display:none;
+  font-size:26px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- FRONT PAGE -->
+<div class="screen" id="front">
+  <img src="couple.jpg">
+  <h1>Valentine’s Day ❤️</h1>
+  <button onclick="next()">YES ❤️</button>
+</div>
+
+<!-- MESSAGE PAGE -->
+<div class="screen hidden" id="message">
+  <div class="box" id="box">
+    <p>
+      Hey my love 🥰<br><br>
+      Snapchat lo start ayyi,<br>
+      today my heart became yours ❤️<br><br>
+      You are my safe place.
+    </p>
+
+    <b>
+      Ee ratri sakshiga…<br>
+      naa jeevitham motham naa Valentine ga untava? 💍
+    </b><br><br>
+
+    <button onclick="final()">YES ❤️</button>
+  </div>
+
+  <div id="final">
+    🥹💖<br><br>
+    Forever yours,<br>
+    <b>Nana ❤️</b>
+  </div>
+</div>
+
+<script>
+function next(){
+  front.classList.add("hidden");
+  message.classList.remove("hidden");
+}
+function final(){
+  box.style.display="none";
+  document.getElementById("final").style.display="block";
+}
+</script>
+
+</body>
+</html>
